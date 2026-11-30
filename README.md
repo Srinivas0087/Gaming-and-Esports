@@ -5,6 +5,6 @@ i have create the github collabrations
 Collabrators:
 1. k-rishith
 2. Srinivas0087
-3. yendurilakshman12012004
+3. Lakshman
 4. lbalasai
 5. ravikumar-1803
