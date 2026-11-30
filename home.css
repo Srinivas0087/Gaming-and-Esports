@@ -1,0 +1,180 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    color: #17172f;
+    font-family: Arial, sans-serif;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+.navbar {
+    min-height: 82px;
+    padding: 0 40px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 30px;
+    background: #fff;
+    border-bottom: 1px solid #eceaf5;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    flex-shrink: 0;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.logo svg {
+    width: 48px;
+    color: #5b22df;
+}
+
+.logo-accent {
+    color: #7938f5;
+}
+
+.nav-content,
+.nav-links,
+.nav-actions {
+    display: flex;
+    align-items: center;
+    text-align: center;
+}
+
+.nav-content {
+    flex: 1;
+    justify-content: space-between;
+    gap: 24px;
+}
+
+.nav-links {
+    flex: 1;
+    align-self: stretch;
+    justify-content: center;
+    gap: 24px;
+}
+
+.nav-links a {
+    display: flex;
+    align-items: center;
+    min-height: 82px;
+    font-size: 17px;
+    font-weight: 600;
+}
+
+.nav-links a:hover,
+.nav-links .active {
+    color: #5b22df;
+}
+
+.nav-links .active {
+    border-bottom: 3px solid #5b22df;
+}
+
+.nav-actions {
+    gap: 24px;
+}
+
+.sign-in {
+    min-width: 128px;
+    height: 48px;
+    padding: 0 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    color: #fff;
+    background: #5b22df;
+    border-radius: 30px;
+    font-weight: bold;
+}
+
+.sign-in:hover {
+    background: #4818c4;
+}
+
+.menu-button {
+    display: none;
+    padding: 10px;
+    background: #f5f3fa;
+    border: 1px solid #ebe8f4;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.menu-button span {
+    display: block;
+    width: 22px;
+    height: 2px;
+    margin: 4px 0;
+    background: #17172f;
+}
+
+.sr-only {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+}
+
+@media (max-width: 1100px) {
+    .navbar {
+        position: relative;
+        flex-wrap: wrap;
+        padding: 14px 24px;
+    }
+
+    .menu-button {
+        display: block;
+    }
+
+    .nav-content {
+        display: none;
+        flex-basis: 100%;
+        align-items: stretch;
+        flex-direction: column;
+        gap: 16px;
+        padding: 10px 0;
+    }
+
+    .nav-content.show {
+        display: flex;
+    }
+
+    .nav-links {
+        flex: initial;
+        align-items: stretch;
+        flex-direction: column;
+        justify-content: flex-start;
+        gap: 0;
+    }
+
+    .nav-links a {
+        min-height: 42px;
+    }
+
+    .nav-links .active {
+        border-bottom: 0;
+    }
+
+    .nav-actions {
+        align-items: stretch;
+        flex-direction: column;
+        gap: 12px;
+    }
+
+    .search,
+    .sign-in {
+        width: 100%;
+    }
+}
