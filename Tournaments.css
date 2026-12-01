@@ -6,20 +6,27 @@ button{
     background-color: white;
 }
 .imgs{
+    background-size: cover;
     height: 100px;
-    width: 100px;
     border-radius: 10px;
+}
+.imgs:hover{
+    transform: scale(1.1);
+    transition: 0.5s;
 }
 .card{
     background-color: white;
+    background-size: cover;
     border: 2px solid grey;
     border-radius: 10px;
-    padding: 10px;
+    padding: 10 px;
     margin: 5px;
     display: flex;
     flex-direction: column;
     align-items: center;
     min-width: 300px;
+    padding-top: 10px;
+    padding-bottom: 10px;
 }
 .card h2{
     color: black;
