@@ -103,6 +103,6 @@ h1{
     font-family:"caveat",sans-serif;
 }
 .card:hover{
-    transform:translateY(-10px);
+    transform:translateY(-9px);
     box-shadow:0px;
 }
