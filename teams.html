@@ -7,6 +7,7 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800;900&family=Roboto:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="Tournaments.css">
     <link rel="stylesheet" href="Teams.css">
 </head>
 <body>
@@ -30,68 +31,84 @@
     </header>
 
     <main>
-        <section class="teams-section" aria-labelledby="teams-heading">
-            <div class="teams-inner">
+        <section class="teams-banner">
+            <div>
+                <h1>Teams</h1>
+                <p>Meet the esports teams, explore their stories and see who leads the rankings.</p>
+            </div>
+        </section>
+
+        <section class="dashboard" aria-labelledby="teams-heading">
+            <div class="dashboard__inner">
                 <div class="section-heading">
-                    <h1 id="teams-heading">Teams</h1>
-                    <span class="team-count">8 Teams</span>
+                    <h2 id="teams-heading"><span></span>All Teams</h2>
+                    <p class="team-count">8 teams</p>
                 </div>
 
                 <div class="team-grid">
                     <article class="team-card">
-                        <div class="team-avatar team-avatar--fnatic" aria-hidden="true">F</div>
-                        <h2>Fnatic</h2>
-                        <p class="team-rank">Rank #1</p>
-                        <p class="team-description">A global esports organization competing across multiple games.</p>
+                        <div class="team-card__visual"><div class="team-avatar team-avatar--fnatic" aria-hidden="true">F</div></div>
+                        <div class="team-card__body">
+                            <h3>Fnatic</h3>
+                            <p class="team-rank">Rank #1</p>
+                            <p>A global esports organization competing across multiple games.</p>
+                        </div>
                     </article>
-
                     <article class="team-card">
-                        <div class="team-avatar team-avatar--g2" aria-hidden="true">G</div>
-                        <h2>G2 Esports</h2>
-                        <p class="team-rank">Rank #2</p>
-                        <p class="team-description">An international esports organization with teams across major titles.</p>
+                        <div class="team-card__visual"><div class="team-avatar team-avatar--g2" aria-hidden="true">G</div></div>
+                        <div class="team-card__body">
+                            <h3>G2 Esports</h3>
+                            <p class="team-rank">Rank #2</p>
+                            <p>An international esports organization with teams across major titles.</p>
+                        </div>
                     </article>
-
                     <article class="team-card">
-                        <div class="team-avatar team-avatar--navi" aria-hidden="true">N</div>
-                        <h2>NAVI</h2>
-                        <p class="team-rank">Rank #3</p>
-                        <p class="team-description">A European esports organization with a worldwide competitive presence.</p>
+                        <div class="team-card__visual"><div class="team-avatar team-avatar--navi" aria-hidden="true">N</div></div>
+                        <div class="team-card__body">
+                            <h3>NAVI</h3>
+                            <p class="team-rank">Rank #3</p>
+                            <p>A European esports organization with a worldwide competitive presence.</p>
+                        </div>
                     </article>
-
                     <article class="team-card">
-                        <div class="team-avatar team-avatar--liquid" aria-hidden="true">T</div>
-                        <h2>Team Liquid</h2>
-                        <p class="team-rank">Rank #4</p>
-                        <p class="team-description">A long-running esports organization competing across many titles.</p>
+                        <div class="team-card__visual"><div class="team-avatar team-avatar--liquid" aria-hidden="true">T</div></div>
+                        <div class="team-card__body">
+                            <h3>Team Liquid</h3>
+                            <p class="team-rank">Rank #4</p>
+                            <p>A long-running esports organization competing across many titles.</p>
+                        </div>
                     </article>
-
                     <article class="team-card">
-                        <div class="team-avatar team-avatar--t1" aria-hidden="true">T</div>
-                        <h2>T1</h2>
-                        <p class="team-rank">Rank #5</p>
-                        <p class="team-description">A South Korean esports organization with a storied competitive history.</p>
+                        <div class="team-card__visual"><div class="team-avatar team-avatar--t1" aria-hidden="true">T</div></div>
+                        <div class="team-card__body">
+                            <h3>T1</h3>
+                            <p class="team-rank">Rank #5</p>
+                            <p>A South Korean esports organization with a storied competitive history.</p>
+                        </div>
                     </article>
-
                     <article class="team-card">
-                        <div class="team-avatar team-avatar--sentinels" aria-hidden="true">S</div>
-                        <h2>Sentinels</h2>
-                        <p class="team-rank">Rank #6</p>
-                        <p class="team-description">A North American esports organization known across competitive gaming.</p>
+                        <div class="team-card__visual"><div class="team-avatar team-avatar--sentinels" aria-hidden="true">S</div></div>
+                        <div class="team-card__body">
+                            <h3>Sentinels</h3>
+                            <p class="team-rank">Rank #6</p>
+                            <p>A North American esports organization known across competitive gaming.</p>
+                        </div>
                     </article>
-
                     <article class="team-card">
-                        <div class="team-avatar team-avatar--loud" aria-hidden="true">L</div>
-                        <h2>LOUD</h2>
-                        <p class="team-rank">Rank #7</p>
-                        <p class="team-description">A Brazilian esports organization with teams in multiple games.</p>
+                        <div class="team-card__visual"><div class="team-avatar team-avatar--loud" aria-hidden="true">L</div></div>
+                        <div class="team-card__body">
+                            <h3>LOUD</h3>
+                            <p class="team-rank">Rank #7</p>
+                            <p>A Brazilian esports organization with teams in multiple games.</p>
+                        </div>
                     </article>
-
                     <article class="team-card">
-                        <div class="team-avatar team-avatar--geng" aria-hidden="true">G</div>
-                        <h2>Gen.G</h2>
-                        <p class="team-rank">Rank #8</p>
-                        <p class="team-description">An international esports organization with teams in several regions.</p>
+                        <div class="team-card__visual"><div class="team-avatar team-avatar--geng" aria-hidden="true">G</div></div>
+                        <div class="team-card__body">
+                            <h3>Gen.G</h3>
+                            <p class="team-rank">Rank #8</p>
+                            <p>An international esports organization with teams in several regions.</p>
+                        </div>
                     </article>
                 </div>
             </div>
