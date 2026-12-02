@@ -5,19 +5,19 @@
 */
 
 :root {
-    --page-bg: #f8fafc;
-    --surface: #eef4f8;
+    --page-bg: #f6f5f8;
+    --surface: #ffffff;
     --surface-raised: #ffffff;
-    --border: #dbe4ec;
+    --border: #e4e1e9;
 
-    --text-primary: #071a2f;
-    --text-secondary: #334155;
-    --text-muted: #64748b;
+    --text-primary: #171525;
+    --text-secondary: #454253;
+    --text-muted: #777383;
 
-    --accent: #06b6d4;
-    --accent-dark: #0891b2;
-    --highlight: #38bdf8;
-    --button-bg: #071a2f;
+    --accent: #a78bfa;
+    --accent-dark: #7653d6;
+    --highlight: #c4b5fd;
+    --button-bg: #171525;
 }
 
 * {
@@ -37,10 +37,6 @@ body {
     font-family: "Roboto", Arial, sans-serif;
 }
 
-p {
-    font-family: "Alice", Georgia, serif;
-}
-
 /* Navigation */
 
 .navbar {
@@ -57,7 +53,7 @@ p {
 }
 
 .logo {
-    color: var(--text-primary);
+    color: #ffffff;
     font-size: 21px;
     font-weight: 800;
     letter-spacing: -0.5px;
@@ -85,14 +81,14 @@ p {
 
 .nav-links a,
 .sign-in {
-    color: var(--text-secondary);
+    color: rgba(255, 255, 255, 0.82);
     font-size: 14px;
     font-weight: 700;
     text-decoration: none;
 }
 
 .nav-links a.active {
-    color: var(--accent-dark);
+    color: #ffffff;
 }
 
 .sign-in {
@@ -100,23 +96,24 @@ p {
     align-items: center;
     gap: 8px;
     padding: 12px 17px;
-    border: 1px solid transparent;
-    border-radius: 7px;
-    background: var(--button-bg);
-    color: var(--accent);
+    border: 1px solid rgba(255, 255, 255, 0.38);
+    border-radius: 6px;
+    background: rgba(23, 21, 37, 0.44);
+    color: #ffffff;
+    transition: background-color 0.2s ease, border-color 0.2s ease;
 }
 
 .sign-in:hover,
 .arena-banner__button:hover,
 .tournament-card a:hover {
     border-color: var(--highlight);
-    background: var(--accent);
-    color: var(--button-bg);
+    background: var(--accent-dark);
+    color: #ffffff;
 }
 
 /* Homepage hero */
 
-.arena-banner {
+section.arena-banner {
     display: flex;
     align-items: center;
     min-height: 100vh;
@@ -124,15 +121,16 @@ p {
     background:
         linear-gradient(
             90deg,
-            rgba(248, 250, 252, 0.96) 0%,
-            rgba(248, 250, 252, 0.76) 36%,
-            rgba(248, 250, 252, 0.08) 68%
+            rgba(18, 16, 32, 0.94) 0%,
+            rgba(18, 16, 32, 0.78) 42%,
+            rgba(18, 16, 32, 0.14) 100%
         ),
-        url("banner.png") center / cover no-repeat;
+        url('assets/banner.png') center / cover no-repeat;
 }
 
 .arena-banner__content {
-    max-width: 610px;
+    max-width: 600px;
+    color: #ffffff;
 }
 
 .arena-banner__eyebrow {
@@ -154,23 +152,23 @@ p {
 }
 
 .arena-banner h1 {
-    color: var(--text-primary);
+    color: #ffffff;
     font-family: "Poppins", sans-serif;
-    font-size: clamp(52px, 6vw, 76px);
-    line-height: 0.95;
-    letter-spacing: -5px;
+    font-size: clamp(50px, 6vw, 78px);
+    line-height: 1;
+    letter-spacing: -4px;
 }
 
 .arena-banner h1 span {
-    color: var(--accent-dark);
+    color: #c4b5fd;
 }
 
 .arena-banner__description {
-    max-width: 510px;
+    max-width: 470px;
     margin: 24px 0 28px;
-    color: var(--text-secondary);
-    font-size: 17px;
-    line-height: 1.7;
+    color: rgba(255, 255, 255, 0.82);
+    font-size: 16px;
+    line-height: 1.75;
 }
 
 .arena-banner__actions {
@@ -185,9 +183,9 @@ p {
     gap: 12px;
     padding: 15px 20px;
     border: 1px solid transparent;
-    border-radius: 7px;
-    background: var(--button-bg);
-    color: var(--accent);
+    border-radius: 6px;
+    background: #ffffff;
+    color: var(--button-bg);
     font-size: 14px;
     font-weight: 800;
     text-decoration: none;
@@ -195,7 +193,7 @@ p {
 }
 
 .arena-banner__link {
-    color: var(--text-muted);
+    color: rgba(255, 255, 255, 0.88);
     font-size: 14px;
     font-weight: 800;
     text-decoration-thickness: 2px;
@@ -207,7 +205,7 @@ p {
     align-items: center;
     gap: 9px;
     margin-top: 36px;
-    color: var(--text-muted);
+    color: rgba(255, 255, 255, 0.68);
     font-size: 10px;
     font-weight: 800;
     letter-spacing: 1.5px;
@@ -218,19 +216,19 @@ p {
     width: 7px;
     height: 7px;
     border-radius: 50%;
-    background: var(--highlight);
+    background: #c4b5fd;
 }
 
 /* Dashboard sections */
 
 .dashboard {
-    padding: 38px 0 30px;
+    padding: 56px 0 48px;
     background: var(--page-bg);
 }
 
 .dashboard__inner {
-    width: 82%;
-    max-width: 1260px;
+    width: 86%;
+    max-width: 1200px;
     margin: 0 auto;
 }
 
@@ -238,7 +236,7 @@ p {
     display: flex;
     align-items: center;
     justify-content: space-between;
-    margin-bottom: 22px;
+    margin-bottom: 20px;
 }
 
 .section-heading h2 {
@@ -246,14 +244,14 @@ p {
     align-items: center;
     gap: 10px;
     color: var(--text-primary);
-    font-size: 24px;
-    letter-spacing: -0.6px;
+    font-size: 22px;
+    letter-spacing: -0.4px;
 }
 
 .section-heading h2 span {
-    width: 4px;
-    height: 38px;
-    background: var(--highlight);
+    width: 3px;
+    height: 26px;
+    background: var(--accent-dark);
 }
 
 .section-heading a {
@@ -275,19 +273,19 @@ p {
     display: grid;
     grid-template-rows: 180px 1fr;
     gap: 14px;
-    min-height: 420px;
+    min-height: 400px;
     padding: 12px;
     border: 1px solid var(--border);
-    border-radius: 13px;
+    border-radius: 9px;
     background: var(--surface);
     transition: background-color 0.25s ease, border-color 0.25s ease,
         box-shadow 0.25s ease;
 }
 
 .tournament-card:hover {
-    border-color: var(--accent);
-    background: var(--surface-raised);
-    box-shadow: 0 8px 20px rgba(6, 182, 212, 0.16);
+    transform: translateY(-3px);
+    border-color: #c8b9ef;
+    box-shadow: 0 10px 24px rgba(38, 28, 62, 0.08);
 }
 
 .tournament-card__image {
@@ -300,8 +298,7 @@ p {
 }
 
 .tournament-card__image:hover {
-    transform: scale(1.04);
-    cursor: pointer;
+    transform: scale(1.02);
 }
 
 .tournament-card__body {
@@ -335,7 +332,7 @@ p {
     margin-top: auto;
     padding: 10px 16px;
     border: 1px solid transparent;
-    border-radius: 7px;
+    border-radius: 5px;
     background: var(--button-bg);
     color: var(--accent);
     font-size: 13px;
@@ -369,7 +366,7 @@ p {
     min-height: 420px;
     overflow: hidden;
     border: 1px solid var(--border);
-    border-radius: 16px;
+    border-radius: 9px;
     background: var(--surface);
     transition: transform 0.3s ease, background-color 0.25s ease,
         border-color 0.25s ease, box-shadow 0.3s ease;
@@ -377,9 +374,9 @@ p {
 
 .news-card:hover {
     transform: translateY(-5px);
-    border-color: var(--accent);
+    border-color: #c8b9ef;
     background: var(--surface-raised);
-    box-shadow: 0 8px 22px rgba(6, 182, 212, 0.16);
+    box-shadow: 0 10px 24px rgba(38, 28, 62, 0.08);
 }
 
 .news-card__image {
@@ -473,16 +470,16 @@ p {
     min-height: 150px;
     padding: 16px 10px;
     border: 1px solid var(--border);
-    border-radius: 12px;
+    border-radius: 9px;
     background: var(--surface);
     transition: background-color 0.25s ease, border-color 0.25s ease,
         box-shadow 0.25s ease;
 }
 
 .team-card:hover {
-    border-color: var(--accent);
+    border-color: #c8b9ef;
     background: var(--surface-raised);
-    box-shadow: 0 8px 20px rgba(6, 182, 212, 0.16);
+    box-shadow: 0 10px 24px rgba(38, 28, 62, 0.08);
 }
 
 .team-card strong {
@@ -560,7 +557,7 @@ footer {
     align-items: center;
     justify-content: center;
     height: 74px;
-    background: var(--button-bg);
+    background: #171525;
     color: var(--page-bg);
     font-size: 14px;
 }
@@ -578,15 +575,15 @@ footer a {
         display: none;
     }
 
-    .arena-banner {
+    section.arena-banner {
         background:
             linear-gradient(
                 90deg,
-                rgba(248, 250, 252, 0.94) 0%,
-                rgba(248, 250, 252, 0.75) 58%,
-                rgba(248, 250, 252, 0.2) 100%
+                rgba(18, 16, 32, 0.76) 0%,
+                rgba(18, 16, 32, 0.58) 58%,
+                rgba(18, 16, 32, 0.22) 100%
             ),
-            url("banner.png") 62% center / cover no-repeat;
+            url("assets/banner.png") 62% center / cover no-repeat;
     }
 
     .dashboard__inner {
@@ -618,22 +615,23 @@ footer a {
         padding: 10px 12px;
     }
 
-    .arena-banner {
+    section.arena-banner {
         align-items: flex-end;
         min-height: 780px;
         padding: 100px 20px 55px;
         background:
             linear-gradient(
                 180deg,
-                rgba(248, 250, 252, 0.45) 0%,
-                rgba(248, 250, 252, 0.96) 72%
+                rgba(18, 16, 32, 0.12) 0%,
+                rgba(18, 16, 32, 0.72) 42%,
+                #121020 82%
             ),
-            url("banner.png") 58% top / cover no-repeat;
+            url("assets/banner.png") 58% top / cover no-repeat;
     }
 
     .arena-banner h1 {
-        font-size: 50px;
-        letter-spacing: -3px;
+        font-size: clamp(44px, 11vw, 52px);
+        letter-spacing: -2.6px;
     }
 
     .arena-banner__actions {
@@ -642,7 +640,7 @@ footer a {
     }
 
     .dashboard {
-        padding-top: 28px;
+        padding: 36px 0 32px;
     }
 
     .dashboard__inner {
