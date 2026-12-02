@@ -8,26 +8,45 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800;900&family=Roboto:wght@400;500;600;700;800&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="Tournaments.css">
+    <link rel="stylesheet" href="mobile-nav.css">
+    <link rel="stylesheet" href="social-footer.css">
 </head>
 <body>
     <header class="navbar">
         <a class="logo" href="home.html">
             <img src="assets/logo.png" alt="Battle Arena Logo">
         </a>
-        <div class="nav-content">
-            <nav class="nav-links">
+        <div class="nav-content desktop-nav-content">
+            <nav class="nav-links" aria-label="Main navigation">
                 <a href="home.html">Home</a>
-                <a href="Tournaments.html">Tournaments</a>
+                <a class="active" href="Tournaments.html" aria-current="page">Tournaments</a>
                 <a href="Teams.html">Teams</a>
                 <a href="players.html">Players</a>
                 <a href="news.html">News</a>
                 <a href="Gallery.html">Gallery</a>
-                <a class="active" href="About.html">About</a>
+                <a href="About.html">About</a>
             </nav>
             <div class="nav-actions">
                 <a class="sign-in" href="login.html"><span>♟</span> Sign In</a>
             </div>
         </div>
+        <details class="mobile-nav-menu">
+            <summary><span class="mobile-nav-menu__icon" aria-hidden="true"><span></span><span></span><span></span></span>Menu</summary>
+            <div class="nav-content">
+                <nav class="nav-links" aria-label="Mobile navigation">
+                    <a href="home.html">Home</a>
+                    <a class="active" href="Tournaments.html" aria-current="page">Tournaments</a>
+                    <a href="Teams.html">Teams</a>
+                    <a href="players.html">Players</a>
+                    <a href="news.html">News</a>
+                    <a href="Gallery.html">Gallery</a>
+                    <a href="About.html">About</a>
+                </nav>
+                <div class="nav-actions">
+                    <a class="sign-in" href="login.html"><span>♟</span> Sign In</a>
+                </div>
+            </div>
+        </details>
     </header>
 
     <main>
@@ -139,8 +158,15 @@
         </section>
     </main>
 
-    <footer>
-        <p>© 2026 GameArena. All rights reserved.</p>
+    <footer class="social-footer">
+        <div class="social-footer__content">
+            <p>© 2026 GameArena. All rights reserved. by No Backend No Problem</p>
+            <nav class="social-footer__links" aria-label="Social media">
+                <a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><img src="assets/instagram.svg" alt=""></a>
+                <a href="https://twitter.com/" target="_blank" rel="noopener noreferrer" aria-label="Twitter"><img src="assets/twitter.svg" alt=""></a>
+                <a href="https://www.linkedin.com/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><img src="assets/linkedin.svg" alt=""></a>
+            </nav>
+        </div>
     </footer>
 </body>
 </html>
