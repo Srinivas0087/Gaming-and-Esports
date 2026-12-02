@@ -4,27 +4,31 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Gallery | GameArena</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800;900&family=Roboto:wght@400;500;600;700;800&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="home.css">
     <link rel="stylesheet" href="Gallery.css">
 </head>
 <body>
-    <header class="navbar">
+    <header class="navbar gallery-navbar">
         <a class="logo" href="home.html">
-            <span>Games & <span class="logo-accent">Esport</span></span>
+            <img src="assets/logo.png" alt="Battle Arena">
         </a>
 
-        <button class="menu-button" type="button" aria-label="Toggle navigation" aria-expanded="false" aria-controls="gallery-nav">
-            <span></span>
-            <span></span>
-            <span></span>
-            <span class="sr-only">Menu</span>
-        </button>
+        <input class="gallery-menu-toggle" type="checkbox" id="gallery-menu-toggle" aria-controls="gallery-nav">
+        <label class="gallery-menu" for="gallery-menu-toggle">
+            <span aria-hidden="true"></span>
+            <span aria-hidden="true"></span>
+            <span aria-hidden="true"></span>
+            <span class="sr-only">Toggle navigation</span>
+        </label>
 
         <div class="nav-content" id="gallery-nav">
             <nav class="nav-links" aria-label="Main navigation">
                 <a href="home.html">Home</a>
                 <a href="Tournaments.html">Tournaments</a>
-                <a href="#teams">Teams</a>
+                <a href="Teams.html">Teams</a>
                 <a href="players.html">Players</a>
                 <a href="news.html">News</a>
                 <a class="active" href="Gallery.html" aria-current="page">Gallery</a>
