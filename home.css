@@ -53,15 +53,17 @@ body {
 }
 
 .logo {
-    color: #ffffff;
-    font-size: 21px;
-    font-weight: 800;
-    letter-spacing: -0.5px;
+    display: block;
+    flex: 0 0 auto;
+    line-height: 0;
     text-decoration: none;
+    padding-top: 20px;
 }
 
-.logo-accent {
-    color: var(--accent);
+.logo img {
+    display: block;
+    width: 200px;
+    height: auto;
 }
 
 .nav-content,
@@ -78,11 +80,14 @@ body {
 .nav-links {
     gap: 25px;
 }
+.nav-links a:hover {
+    color:var(--highlight);
+}
 
 .nav-links a,
 .sign-in {
     color: rgba(255, 255, 255, 0.82);
-    font-size: 14px;
+    font-size: 15px;
     font-weight: 700;
     text-decoration: none;
 }
@@ -607,8 +612,8 @@ footer a {
         padding: 0 20px;
     }
 
-    .logo {
-        font-size: 17px;
+    .logo img {
+        width: 145px;
     }
 
     .sign-in {
