@@ -4,9 +4,13 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>GameArena</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Alice&family=Poppins:wght@400;500;600;700;800;900&family=Roboto:wght@400;500;600;700;800&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="home.css">
 </head>
 <body>
+    <!-- Navigation bar -->
     <header class="navbar">
         <a class="logo" href="#home">
             <span>Games & <span class="logo-accent">Esport</span></span>
@@ -32,6 +36,177 @@
         </div>
     </header>
 
-    
+    <main>
+        <!--  Banner Section -->
+        <class="arena-banner" id="home"> 
+            <div class="arena-banner__content">
+                <p class="arena-banner__eyebrow"><span></span> The arena is calling</p>
+                <h1 id="arena-title">Play to win.<br><span>Live the game.</span></h1>
+                <p class="arena-banner__description">Follow the competition, discover your next favorite team, and be part of every moment.</p>
+                <div class="arena-banner__actions">
+                    <a class="arena-banner__button" href="#tournaments">Explore tournaments <span aria-hidden="true">→</span></a>
+                    <a class="arena-banner__link" href="#teams">Meet the teams</a>
+                </div>
+                <div class="arena-banner__note"><span></span> Community. Competition. Glory.</div>
+            </div>
+        </section>
+        <!--  Tournaments Section -->
+        <section class="dashboard" id="tournaments">
+            <div class="dashboard__inner">
+                <div class="section-heading">
+                    <h2><span></span>Upcoming Tournaments</h2>
+                    <a href="#tournaments">View All <span aria-hidden="true">→</span></a>
+                </div>
+
+                <div class="tournament-grid">
+                    <article class="tournament-card">
+                        <img class="tournament-card__image" src="image copy.png" alt="Valorant tournament">
+                        <div class="tournament-card__body">
+                            <h3>Valorant<br>Champions<br>Series 2026</h3>
+                            <p class="date"><span>▣</span> Dec 10 – 14,<br>2026</p>
+                            <p class="prize"><span>♜</span> $250,000 ·<br>Upcoming</p>
+                            <a href="#register">Register Now</a>
+                        </div>
+                    </article>
+
+                    <article class="tournament-card">
+                        <img class="tournament-card__image" src="image copy 2.png" alt="BGMI tournament">
+                        <div class="tournament-card__body">
+                            <h3>BGMI Grand<br>Finals</h3>
+                            <p class="date"><span>▦</span> Dec 18 – 21,<br>2026</p>
+                            <p class="prize"><span>♜</span> ₹1,00,000 ·<br>Upcoming</p>
+                            <a href="#register">Register Now</a>
+                        </div>
+                    </article>
+
+                    <article class="tournament-card">
+                        <img class="tournament-card__image" src="image copy 3.png" alt="CS2 tournament">
+                        <div class="tournament-card__body">
+                            <h3>CS2 Major 2026</h3>
+                            <p class="date"><span>▦</span> Dec 25 – 28,<br>2026</p>
+                            <p class="prize"><span>♜</span> $300,000 ·<br>Upcoming</p>
+                            <a href="#register">Register Now</a>
+                        </div>
+                    </article>
+
+                    <article class="tournament-card">
+                        <img class="tournament-card__image" src="image copy 4.png" alt="Dota 2 tournament">
+                        <div class="tournament-card__body">
+                            <h3>Dota 2<br>Invitational</h3>
+                            <p class="date"><span>▦</span> Jan 05 – 08,<br>2027</p>
+                            <p class="prize"><span>♜</span> $500,000 ·<br>Upcoming</p>
+                            <a href="#register">Register Now</a>
+                        </div>
+                    </article>
+                </div>
+
+                <div class="lower-grid">
+                    <section class="news-section" id="news">
+                        <div class="section-heading">
+                            <h2><span></span>Latest Gaming News</h2>
+                        </div>
+                        <div class="news-grid">
+                            <article class="news-card">
+                                <img class="news-card__image news-card__image--esports" src="news-controller.png" alt="White video game controller on a wooden surface">
+                                <div class="news-card__body">
+                                    <!-- <span class="tag">Valorant</span> -->
+                                    <h3>New online gaming rules bring clarity structure to India's esports ecosystem: Industry</h3>
+                                    <p>The rules come into effect from May 1, 2026. Akshat Rathee, Co-founder and Managing Director of NODWIN Gaming said the rules bring much-needed clarity and structure to India's esports ecosystem.</p>
+                                    <div class="news-card__footer">
+                                        <time><span>▦</span> Dec 01, 2026</time>
+                                        <a href="https://esportsinsider.com/2026/12/fancy-united-sweep-original-gaming-to-win-vct-pacific-kickoff-vietnam-qualifier" target="_blank" rel="noopener noreferrer" aria-label="Read about Fancy United qualifying for the VCT Pacific Kickoff">Read More <span aria-hidden="true">→</span></a>
+                                    </div>
+                                </div>
+                            </article>
+
+                            <article class="news-card">
+                                <img class="news-card__image news-card__image--tournament" src="image copy 9.png" alt="Teams competing at a packed esports championship">
+                                <div class="news-card__body">
+                                    <!-- <span class="tag">Counter-Strike</span> -->
+                                    <h3>'It can be unnecessary - and even too much': Are violent video games like Grand Theft Auto 6 becoming too realistic?</h3>
+                                    <p>The latest in the franchise is the most hyped release of 2026 and looks set to push the boundaries of gaming visuals – but it could prove more disturbing than entertaining.</p>
+                                    <div class="news-card__footer">
+                                        <time><span>▦</span> Nov 30, 2026</time>
+                                        <a href="https://esportsinsider.com/2026/11/g2-first-into-stage-3-at-pgl-major-singapore-after-unbeaten-stage-2-run" target="_blank" rel="noopener noreferrer" aria-label="Read about G2 reaching Stage 3 at the PGL Major">Read More <span aria-hidden="true">→</span></a>
+                                    </div>
+                                </div>
+                            </article>
+
+                            <article class="news-card">
+                                <img class="news-card__image" src="news-gaming-community.png" alt="Player competing at a gaming computer">
+                                <div class="news-card__body">
+                                    <span class="tag">Valorant</span>
+                                    <h3>2GAME Extends Its Brazil Qualifier Streak</h3>
+                                    <p>2GAME beat Team Solid 2–0 to claim a fourth straight win at the VCT Americas Brazil qualifier.</p>
+                                    <div class="news-card__footer">
+                                        <time><span>▦</span> Nov 30, 2026</time>
+                                        <a href="https://esportsinsider.com/2026/11/2game-esports-sweep-team-solid-for-fourth-straight-win-in-brazil-kickoff-qualifier" target="_blank" rel="noopener noreferrer" aria-label="Read about 2GAME's fourth straight Brazil qualifier win">Read More <span aria-hidden="true">→</span></a>
+                                    </div>
+                                </div>
+                            </article>
+                        </div>
+                    </section>
+
+                    <section class="teams-section" id="teams">
+                        <div class="section-heading">
+                            <h2><span></span>Top Teams</h2>
+                            <a href="#teams">View All <span aria-hidden="true">→</span></a>
+                        </div>
+                        <div class="team-grid">
+                            <article class="team-card">
+                                <strong class="fnc">FNC</strong>
+                                <span>Fnatic</span>
+                                <div class="team-card__details">
+                                    <small><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 4h12v5a6 6 0 0 1-12 0V4Zm0 2H3v2a4 4 0 0 0 4 4m11-6h3v2a4 4 0 0 1-4 4m-5 5v3m-4 0h8"/></svg>Best Record</small>
+                                    <b>24 Wins · 5 Losses</b>
+                                    <em><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 21h8m-4-4v4m-6-17h12v5a6 6 0 0 1-12 0V4Zm0 2H3v2a4 4 0 0 0 4 4m11-6h3v2a4 4 0 0 1-4 4"/></svg>$180,000 Rewards</em>
+                                </div>
+                            </article>
+                            <article class="team-card">
+                                <strong class="g2">G2</strong>
+                                <span>G2 Esports</span>
+                                <div class="team-card__details">
+                                    <small><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 4h12v5a6 6 0 0 1-12 0V4Zm0 2H3v2a4 4 0 0 0 4 4m11-6h3v2a4 4 0 0 1-4 4m-5 5v3m-4 0h8"/></svg>Best Record</small>
+                                    <b>21 Wins · 7 Losses</b>
+                                    <em><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 21h8m-4-4v4m-6-17h12v5a6 6 0 0 1-12 0V4Zm0 2H3v2a4 4 0 0 0 4 4m11-6h3v2a4 4 0 0 1-4 4"/></svg>$165,000 Rewards</em>
+                                </div>
+                            </article>
+                            <article class="team-card">
+                                <strong class="navi">NAVI</strong>
+                                <span>NAVI</span>
+                                <div class="team-card__details">
+                                    <small><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 4h12v5a6 6 0 0 1-12 0V4Zm0 2H3v2a4 4 0 0 0 4 4m11-6h3v2a4 4 0 0 1-4 4m-5 5v3m-4 0h8"/></svg>Best Record</small>
+                                    <b>19 Wins · 6 Losses</b>
+                                    <em><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 21h8m-4-4v4m-6-17h12v5a6 6 0 0 1-12 0V4Zm0 2H3v2a4 4 0 0 0 4 4m11-6h3v2a4 4 0 0 1-4 4"/></svg>$150,000 Rewards</em>
+                                </div>
+                            </article>
+                            <article class="team-card">
+                                <strong class="tl">TL</strong>
+                                <span>Team Liquid</span>
+                                <div class="team-card__details">
+                                    <small><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 4h12v5a6 6 0 0 1-12 0V4Zm0 2H3v2a4 4 0 0 0 4 4m11-6h3v2a4 4 0 0 1-4 4m-5 5v3m-4 0h8"/></svg>Best Record</small>
+                                    <b>18 Wins · 8 Losses</b>
+                                    <em><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 21h8m-4-4v4m-6-17h12v5a6 6 0 0 1-12 0V4Zm0 2H3v2a4 4 0 0 0 4 4m11-6h3v2a4 4 0 0 1-4 4"/></svg>$135,000 Rewards</em>
+                                </div>
+                            </article>
+                            <article class="team-card">
+                                <strong class="t1">T1</strong>
+                                <span>T1</span>
+                                <div class="team-card__details">
+                                    <small><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 4h12v5a6 6 0 0 1-12 0V4Zm0 2H3v2a4 4 0 0 0 4 4m11-6h3v2a4 4 0 0 1-4 4m-5 5v3m-4 0h8"/></svg>Best Record</small>
+                                    <b>26 Wins · 4 Losses</b>
+                                    <em><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 21h8m-4-4v4m-6-17h12v5a6 6 0 0 1-12 0V4Zm0 2H3v2a4 4 0 0 0 4 4m11-6h3v2a4 4 0 0 1-4 4"/></svg>$210,000 Rewards</em>
+                                </div>
+                            </article>
+                        </div>
+                    </section>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>© 2026 GameArena · Built by a team No Backend No problem.</p>
+    </footer>
 </body>
 </html>
