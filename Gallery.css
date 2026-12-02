@@ -1,5 +1,5 @@
 .gallery-page{
-    background:linear-gradient(180deg,#261052 0%,#e6e6e6 100%);
+    background:linear-gradient(180deg,#121020 0,#171525 300px,var(--page-bg) 720px);
     color:#ffffff;
     font-family:"Roboto",Arial,sans-serif;
     padding:110px 0 70px;
