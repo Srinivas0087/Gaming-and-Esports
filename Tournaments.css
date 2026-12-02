@@ -42,11 +42,16 @@ body {
 }
 
 .logo {
-    color: #ffffff;
-    font-size: 21px;
-    font-weight: 800;
-    letter-spacing: -0.5px;
-    text-decoration: none;
+    display: block;
+    flex: 0 0 auto;
+    line-height: 0;
+    padding-top: 20px;
+}
+
+.logo img {
+    display: block;
+    width: 200px;
+    height: auto;
 }
 
 .logo-accent {
