@@ -3,12 +3,109 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <meta name="description" content="Learn about GameArena, meet the team, and get in touch.">
+    <title>About | GameArena</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&family=Roboto:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="About.css">
 </head>
 <body>
-    <article>
-        <h1>About GameArena</h1>
-        <p>GameArena</p>
-    </article>
+    <header class="navbar">
+        <a class="logo" href="home.html">
+            <img src="assets/logo.png">
+        </a>
+        <div class="nav-content">
+            <nav class="nav-links">
+                <a href="home.html">Home</a>
+                <a href="Tournaments.html">Tournaments</a>
+                <a href="Teams.html">Teams</a>
+                <a href="players.html">Players</a>
+                <a href="news.html">News</a>
+                <a href="Gallery.html">Gallery</a>
+                <a class="active" href="About.html">About</a>
+            </nav>
+            <div class="nav-actions">
+                <a class="sign-in" href="login.html"><span>♟</span> Sign In</a>
+            </div>
+        </div>
+    </header>
+
+    <section class="about-hero">
+        <div class="about-hero__content">
+            <!-- <p class="about-hero__eyebrow"><span></span> Who we are</p> -->
+            <h1 id="about-title">About <span>GameArena</span></h1>
+            <p>GameArena brings players, teams and fans together in one place. We list tournaments, follow pro teams and share the news that matters.</p>
+        </div>
+    </section>
+
+    <main class="about-layout">
+        <div class="about-content">
+            <section class="intro">
+                <div class="stats">
+                    <div><strong>500+</strong><span>Tournaments</span></div>
+                    <div><strong>1M+</strong><span>Gamers</span></div>
+                    <div><strong>50+</strong><span>Pro Teams</span></div>
+                </div>
+            </section>
+
+            <section class="team-section">
+                <h2 id="team-title">Meet the Team</h2>
+                <div class="team-grid">
+                    <article class="team-card">
+                        <span class="member-avatar">1</span>
+                        <h3>Member 1</h3>
+                        <p>Lead</p>
+                    </article>
+                    <article class="team-card">
+                        <span class="member-avatar">2</span>
+                        <h3>Member 2</h3>
+                        <p>Frontend</p>
+                    </article>
+                    <article class="team-card">
+                        <span class="member-avatar">3</span>
+                        <h3>Member 3</h3>
+                        <p>Backend</p>
+                    </article>
+                    <article class="team-card">
+                        <span class="member-avatar">4</span>
+                        <h3>Member 4</h3>
+                        <p>Design</p>
+                    </article>
+                    <article class="team-card">
+                        <span class="member-avatar">5</span>
+                        <h3>Member 5</h3>
+                        <p>Content</p>
+                    </article>
+                </div>
+            </section>
+        </div>
+
+        <section class="contact-card" aria-labelledby="contact-title">
+            <h2 id="contact-title">Contact us</h2>
+            <form id="contact-form">
+                <label for="contact-name">Name</label>
+                <input id="contact-name" name="name" type="text" autocomplete="name" required>
+
+                <label for="contact-message">Message</label>
+                <textarea id="contact-message" name="message" rows="2" required></textarea>
+
+                <button type="submit">Send message</button>
+                <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
+            </form>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <p>© 2026 GameArena · Built by a team of 5 · <a href="README.md">Project overview</a></p>
+    </footer>
+
+    <script>
+        document.getElementById("contact-form").addEventListener("submit", function (event) {
+            event.preventDefault();
+            document.getElementById("form-status").textContent =
+                "This demo contact form is not connected to an inbox yet.";
+        });
+    </script>
 </body>
 </html>
