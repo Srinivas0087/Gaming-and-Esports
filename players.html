@@ -3,86 +3,77 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>Players | GameArena</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800;900&family=Roboto:wght@400;500;600;700;800&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="players_and_news.css">
 </head>
 <body>
     <header class="navbar">
-        <a class="logo" href="#home">
-            <span>Games & <span class="logo-accent">Esport</span></span>
+        <a class="logo" href="home.html">
+            <span>Games &amp; <span class="logo-accent">Esport</span></span>
         </a>
 
         <div class="nav-content">
-            <nav class="nav-links">
-                <a href="#home">Home</a>
-                <a href="#tournaments">Tournaments</a>
-                <a href="#teams">Teams</a>
-                <a class="active" href="#players">Players</a>
-                <a href="#news">News</a>
-                <a href="#gallery">Gallery</a>
-                <a href="#about">About</a>
+            <nav class="nav-links" aria-label="Main navigation">
+                <a href="home.html">Home</a>
+                <a href="Tournaments.html">Tournaments</a>
+                <a href="Teams.html">Teams</a>
+                <a class="active" href="players.html" aria-current="page">Players</a>
+                <a href="news.html">News</a>
+                <a href="Gallery.html">Gallery</a>
+                <a href="About.html">About</a>
             </nav>
-
-            <div class="nav-actions">
-
-                <a class="sign-in" href="#sign-in">
-                    <span aria-hidden="true">♟</span> Sign In
-                </a>
-            </div>
+            <a class="sign-in" href="login.html"><span aria-hidden="true">♟</span> Sign In</a>
         </div>
     </header>
-    <main class="page-container">
-        <div class="page-header">
-            <h1>Players</h1>
-        </div>
-        <input class="search-bar" type="search" placeholder="Search players, teams or games..." >
-        <section class="player-cont">
-            <div class="player-card">
-                <div class="player-photo">A</div>
-                <h2 class="player-name">Ace</h2>
-                <p class="player-game">Fnatic . Valorant</p>
+    <main>
+        <section class="page-banner">
+            <div>
+                <h1>Players</h1>
+                <p>Meet the players making an impact across every competitive arena.</p>
             </div>
-            <div class="player-card">
-                <div class="player-photo">A</div>
-                <h2 class="player-name">Ace</h2>
-                <p class="player-game">Fnatic . Valorant</p>
-            </div>
-            <div class="player-card">
-                <div class="player-photo">A</div>
-                <h2 class="player-name">Ace</h2>
-                <p class="player-game">Fnatic . Valorant</p>
-            </div>
-            <div class="player-card">
-                <div class="player-photo">A</div>
-                <h2 class="player-name">Ace</h2>
-                <p class="player-game">Fnatic . Valorant</p>
-            </div>
-            <div class="player-card">
-                <div class="player-photo">A</div>
-                <h2 class="player-name">Ace</h2>
-                <p class="player-game">Fnatic . Valorant</p>
-            </div>
-            <div class="player-card">
-                <div class="player-photo">A</div>
-                <h2 class="player-name">Ace</h2>
-                <p class="player-game">Fnatic . Valorant</p>
-            </div>
-            <div class="player-card">
-                <div class="player-photo">A</div>
-                <h2 class="player-name">Ace</h2>
-                <p class="player-game">Fnatic . Valorant</p>
-            </div>
-            <div class="player-card">
-                <div class="player-photo">A</div>
-                <h2 class="player-name">Ace</h2>
-                <p class="player-game">Fnatic . Valorant</p>
+        </section>
+
+        <section class="dashboard">
+            <div class="dashboard__inner">
+                <div class="section-heading">
+                    <h2><span></span>Featured Players</h2>
+                    <p class="item-count" id="player-count">8 players</p>
+                </div>
+
+                <input class="search-bar" id="player-search" type="search" placeholder="Search players, teams or games..." aria-label="Search players">
+
+                <div class="player-cont" id="player-grid">
+                    <article class="player-card" data-search="ace fnatic valorant"><div class="player-photo">A</div><h2 class="player-name">Ace</h2><p class="player-game">Fnatic · Valorant</p><a href="#">View profile</a></article>
+                    <article class="player-card" data-search="nova sentinel cs2"><div class="player-photo">N</div><h2 class="player-name">Nova</h2><p class="player-game">Sentinel · CS2</p><a href="#">View profile</a></article>
+                    <article class="player-card" data-search="blaze squad bgmi"><div class="player-photo">B</div><h2 class="player-name">Blaze</h2><p class="player-game">Team Ignite · BGMI</p><a href="#">View profile</a></article>
+                    <article class="player-card" data-search="raven rage free fire"><div class="player-photo">R</div><h2 class="player-name">Raven</h2><p class="player-game">Rage Esports · Free Fire</p><a href="#">View profile</a></article>
+                    <article class="player-card" data-search="ghost orbital dota 2"><div class="player-photo">G</div><h2 class="player-name">Ghost</h2><p class="player-game">Orbital · Dota 2</p><a href="#">View profile</a></article>
+                    <article class="player-card" data-search="kira phoenix league of legends"><div class="player-photo">K</div><h2 class="player-name">Kira</h2><p class="player-game">Phoenix · League of Legends</p><a href="#">View profile</a></article>
+                    <article class="player-card" data-search="drift apex rocket league"><div class="player-photo">D</div><h2 class="player-name">Drift</h2><p class="player-game">Apex · Rocket League</p><a href="#">View profile</a></article>
+                    <article class="player-card" data-search="onyx reapers pubg"><div class="player-photo">O</div><h2 class="player-name">Onyx</h2><p class="player-game">Reapers · PUBG</p><a href="#">View profile</a></article>
+                </div>
             </div>
         </section>
     </main>
 
-    <footer class="footer">
-        &copy; 2026 GameArena · Built by a team of 5 ·
-    </footer>
-
+    <footer><p>&copy; 2026 GameArena. All rights reserved.</p></footer>
+    <script>
+        const playerSearch = document.getElementById("player-search");
+        const playerCards = [...document.querySelectorAll(".player-card")];
+        const playerCount = document.getElementById("player-count");
+        playerSearch.addEventListener("input", () => {
+            const query = playerSearch.value.trim().toLowerCase();
+            let visible = 0;
+            playerCards.forEach(card => {
+                const matches = card.dataset.search.includes(query);
+                card.hidden = !matches;
+                if (matches) visible++;
+            });
+            playerCount.textContent = `${visible} player${visible === 1 ? "" : "s"}`;
+        });
+    </script>
 </body>
 </html>
