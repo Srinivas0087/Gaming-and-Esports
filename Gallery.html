@@ -3,28 +3,33 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Gallery | GameArena</title>
+    <title>Gallery | Battle Arena</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="icon" type="image/png" sizes="78x78" href="assets/applogo.jpeg">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800;900&family=Roboto:wght@400;500;600;700;800&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="home.css">
     <link rel="stylesheet" href="Gallery.css">
 </head>
 <body>
-    <header class="navbar">
+    <header class="navbar gallery-navbar">
         <a class="logo" href="home.html">
-            <span>Games & <span class="logo-accent">Esport</span></span>
+            <img src="assets/logo.png" alt="Battle Arena">
         </a>
 
-        <button class="menu-button" type="button" aria-label="Toggle navigation" aria-expanded="false" aria-controls="gallery-nav">
-            <span></span>
-            <span></span>
-            <span></span>
-            <span class="sr-only">Menu</span>
-        </button>
+        <input class="gallery-menu-toggle" type="checkbox" id="gallery-menu-toggle" aria-controls="gallery-nav">
+        <label class="gallery-menu" for="gallery-menu-toggle">
+            <span aria-hidden="true"></span>
+            <span aria-hidden="true"></span>
+            <span aria-hidden="true"></span>
+            <span class="sr-only">Toggle navigation</span>
+        </label>
 
         <div class="nav-content" id="gallery-nav">
             <nav class="nav-links" aria-label="Main navigation">
                 <a href="home.html">Home</a>
                 <a href="Tournaments.html">Tournaments</a>
-                <a href="#teams">Teams</a>
+                <a href="Teams.html">Teams</a>
                 <a href="players.html">Players</a>
                 <a href="news.html">News</a>
                 <a class="active" href="Gallery.html" aria-current="page">Gallery</a>
@@ -33,7 +38,7 @@
 
             <div class="nav-actions">
                 <a class="sign-in" href="login.html">
-                    <span aria-hidden="true">♟</span> Sign In
+                    <span aria-hidden="true"></span> Sign In
                 </a>
             </div>
         </div>
@@ -44,9 +49,12 @@
         <h1>Gallery</h1>
         <div class="buttons">
             <button class="button">All</button>
-            <button class="button">Matches</button>
-            <button class="button">Teams</button>
-            <button class="button">Events</button>
+            <button class="button">BGMI</button>
+            <button class="button">FREE FIRE</button>
+            <button class="button">Rocket League</button>
+            <button class="button">Valorant</button>
+            <button class="button">CS Go</button>
+            <button class="button">view more</button>
         </div>
         <div class="grid">
             <div class="card img1"></div>
@@ -58,13 +66,13 @@
             <div class="card img7"></div>
             <div class="card img8"></div>
             <div class="card img9"></div>
-            <div class=" card img10"></div>
-            <div class=" card img11"></div>
-            <div class=" card img12"></div>
-            <div class=" card img13"></div>
-            <div class=" card img14"></div>
-            <div class=" card img15"></div>
-            <div class=" card img16"></div>
+            <div class="card img10"></div>
+            <div class="card img11"></div>
+            <div class="card img12"></div>
+            <div class="card img13"></div>
+            <div class="card img14"></div>
+            <div class="card img15"></div>
+            <div class="card img16"></div>
             
         </div>
       </div>

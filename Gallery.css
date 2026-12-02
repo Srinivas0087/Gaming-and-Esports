@@ -1,51 +1,143 @@
 .gallery-page{
-    background:linear-gradient(#35135f,#ffffff);
+    background:linear-gradient(180deg,#121020 0,#171525 300px,var(--page-bg) 720px);
     color:#ffffff;
-    font-family:"Roboto";
-    padding: 40px 24px 70px;
+    font-family:"Roboto",Arial,sans-serif;
+    padding:110px 0 70px;
     min-height:100vh;
     box-sizing:border-box;
-
 }
 .gallery-in{
-    max-width:1280px;
-    width:100%;
-    margin: 0 auto;
+    width:86%;
+    max-width:1200px;
+    margin:0 auto;
 }
 body{
-    margin:0px
+    margin:0;
 }
 h1{
-    display:flex;
-    align-items: center;
-    gap:14px;
-    color:#fffff5;
-    margin-bottom: 22px;
-    font-size:36px;
-    font-weight:700;
-    font-family:"Monoton",sans-serif;
+    color:#ffffff;
+    margin-bottom:22px;
+    font-family:"Poppins",sans-serif;
+    font-size:clamp(32px,4vw,48px);
+    font-weight:800;
+    letter-spacing:-1.5px;
 }
 .buttons{
     display:flex;
-    gap:12px;
-    margin-bottom: 20px;
+    gap:10px;
+    margin-bottom:20px;
     flex-wrap:wrap;
 }
 .button{
-    background:#ffffff;
-    border:0.5px solid;
-    border-radius:800px;
-    padding: 10px 24px;
+    background:var(--surface);
+    border:1px solid var(--border);
+    border-radius:6px;
+    padding:10px 20px;
+    color:var(--text-primary);
     font-size:16px;
-    font-weight:600;
-    border-color:#35135f;
-    transition:0.3s;
+    font-weight:700;
+    transition:background-color .3s ease,border-color .3s ease,color .3s ease;
+}
+.button:first-child{
+    background:var(--accent-dark);
+    border-color:var(--accent-dark);
+    color:#ffffff;
 }
 .button:hover{
-    background-color:#56436a00;
-    border-color:#ffffff;
+    background-color:var(--accent-dark);
+    border-color:var(--accent-dark);
     color:#ffffff;
-    box-shadow:0px 12px 28px rgba(173, 171, 180, 0.3);
+}
+
+.gallery-navbar{
+    background:transparent;
+}
+.gallery-menu{
+    display:none;
+    width:42px;
+    height:42px;
+    padding:9px;
+    border:1px solid rgba(255,255,255,.38);
+    border-radius:6px;
+    background:transparent;
+    cursor:pointer;
+}
+.gallery-menu-toggle{
+    position:absolute;
+    width:1px;
+    height:1px;
+    padding:0;
+    margin:-1px;
+    overflow:hidden;
+    clip:rect(0,0,0,0);
+    white-space:nowrap;
+    clip-path:inset(50%);
+}
+.sr-only{
+    position:absolute;
+    width:1px;
+    height:1px;
+    padding:0;
+    margin:-1px;
+    overflow:hidden;
+    clip:rect(0,0,0,0);
+    white-space:nowrap;
+    clip-path:inset(50%);
+}
+.gallery-menu span{
+    display:block;
+    height:2px;
+    margin:4px 0;
+    background:#ffffff;
+}
+.gallery-menu span.sr-only{
+    background:transparent;
+}
+
+@media(max-width:900px){
+    .gallery-navbar .gallery-menu{
+        display:block;
+    }
+    .gallery-menu-toggle:focus-visible + .gallery-menu{
+        outline:2px solid var(--highlight);
+        outline-offset:3px;
+    }
+    .gallery-navbar .nav-content{
+        display:none;
+        position:absolute;
+        top:100%;
+        left:0;
+        z-index:11;
+        width:100%;
+        padding:16px 5%;
+        align-items:stretch;
+        flex-direction:column;
+        gap:16px;
+        background:#171525;
+    }
+    .gallery-menu-toggle:checked ~ .nav-content{
+        display:flex;
+    }
+    .gallery-menu-toggle:checked ~ .nav-content .nav-links{
+        display:flex;
+        align-items:stretch;
+        flex-direction:column;
+        gap:0;
+    }
+    .gallery-navbar .nav-links a{
+        min-height:42px;
+        padding:10px 0;
+    }
+    .gallery-navbar .nav-links a.active{
+        color:var(--highlight);
+    }
+    .gallery-navbar .nav-actions{
+        align-items:stretch;
+        flex-direction:column;
+    }
+    .gallery-navbar .sign-in{
+        justify-content:center;
+    }
 }
 
 .grid{
@@ -60,13 +152,13 @@ h1{
 }
 @media(max-width:600px){
     .gallery-page{
-        padding:32px 16px 48px;
+        padding:100px 0 48px;
+    }
+    .gallery-in{
+        width:92%;
     }
     .grid{
         grid-template-columns:repeat(2,minmax(0,1fr));
-    }
-    h1{
-        font-size:28px;
     }
 }
 @media(max-width:380px){
@@ -82,8 +174,9 @@ h1{
     min-width:0;
     aspect-ratio:16 / 10;
     border-radius:12px;
-    box-shadow:10px;
-    transition:transform 0.3s ease-in-out;
+    border:2px solid rgba(196,181,253,.6);
+    box-shadow:0 10px 24px rgba(0,0,0,.38);
+    transition:transform .3s ease-in-out,box-shadow .3s ease-in-out,border-color .3s ease-in-out;
     display:flex;
     align-items: center;
     justify-content: center;
@@ -98,60 +191,59 @@ h1{
 }
 .card:hover{
     transform:translateY(-9px);
-    box-shadow:0px;
+    border-color:var(--highlight);
+    box-shadow:0 18px 36px rgba(0,0,0,.58),0 0 0 2px rgba(167,139,250,.22);
 }
 .img1{
-    background-image: url("https://4kwallpapers.com/images/walls/thumbs_3t/12516.jpg");
+    background-image: url("assets/img1.webp");
 }
 .img2{
-    background-image: url("https://sm.ign.com/t/ign_in/screenshot/default/image006-38su_vhs7.2560.jpg");
+    background-image: url("assets/img2.webp");
 }
 .img3{
-    background-image: url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQVnV1yF2JOcbSOSMmOD8a-Fz-yp8pFb7xopZ2yXk8JlyRxEuB1U8iU7lI&s");
+    background-image: url("assets/img3.jpeg");
 }
 .img4{
-    background-image: url("https://upload.wikimedia.org/wikipedia/en/3/31/Dota_2_Steam_artwork.jpg?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=original");
+    background-image: url("assets/img4.jpg");
                    
 }
 .img5{
-    background-image: url("https://plus.unsplash.com/premium_photo-1682097234698-eb9040b2072d?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D");
+    background-image: url("assets/img5.avif");
 }
 .img6{
-    background-image: url("https://i.pinimg.com/474x/93/06/2b/93062bc69b8152c2f70a9c64e2b61090.jpg");
+    background-image: url("assets/img6.jpg");
                    
 }
 .img7{
-    background-image: url("https://www.dexerto.com/cdn-image/wp-content/uploads/2023/03/03/counter-strike-2-csgo-sequel.jpg?width=1200&quality=60&format=auto");
+    background-image: url("assets/img7.avif");
                    
 }
 .img8{
-    background-image: url("https://assetsio.gnwcdn.com/counter-strike_Dwt26M3.jpg?width=690&quality=85&format=jpg&dpr=1.5&auto=webp");
-
+    background-image: url("assets/img8.webp");
 }
 .img9{
-    background-image: url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRnV_I5B3oZR6Ug4FywaL1ibPJB6LCKbu_asQ0ldGCVCg&s");
+    background-image: url("assets/img9.jpeg");
                    
 }
 .img10{
-    background-image: url("https://i.pinimg.com/474x/90/34/95/903495ba2d0a43d56e9efb43ed46d3ec.jpg");
+    background-image: url("assets/img10.jpg");
                    
 }
-
 .img11{
-    background-image: url("https://4kwallpapers.com/images/walls/thumbs_3t/12496.jpg");
+    background-image: url("assets/img11.jpg");
 }
 .img12{
-    background-image: url("https://cdn1.epicgames.com/spt-assets/e6bcca5b37d0457ca881aec508205542/EGS_RocketLeague_PsyonixLLC_G1C_00-zbeqt.jpg?resize=1&w=1280&h=720&quality=medium");
+    background-image: url("assets/img12.webp");
 }
 .img13{
-    background-image: url("https://www.nintendo.com/eu/media/images/10_share_images/games_15/nintendo_switch_download_software_1/2x1_NSwitchDS_RocketLeague_S16_image1600w.jpg");
+    background-image: url("assets/img13.jpg");
 }
 .img14{
-    background-image: url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTkRSzoVQ5JpTmQwe5Nh-BeazgHtIuliF_g6BY3M4BZSw&s");
+    background-image: url("assets/img14.jpeg");
 }
 .img15{
-    background-image: url("https://rockstarintel.com/wp-content/uploads/2025/09/896abb822fdc17d2e565b9eceefffd7a4d78e361-1-scaled.jpg");
+    background-image: url("assets/img15.jpg");
 }
 .img16{
-    background-image: url("https://akm-img-a-in.tosshub.com/sites/itgaming/resources/202412/free-fire-max-mystery-shop171224041738.jpeg");
+    background-image: url("assets/img16.webp");
 }
