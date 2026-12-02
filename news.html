@@ -3,84 +3,90 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Battle Arena</title>
+    <title>News | GameArena</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800;900&family=Roboto:wght@400;500;600;700;800&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="players_and_news.css">
 </head>
 <body>
     <header class="navbar">
-        <a class="logo" href="index.html">
-            <span>Games & <span class="logo-accent">Esport</span></span>
+        <a class="logo" href="home.html">
+            <span>Games &amp; <span class="logo-accent">Esport</span></span>
         </a>
         <div class="nav-content">
             <nav class="nav-links" aria-label="Main navigation">
-                <a href="index.html">Home</a>
-                <a href="#tournaments">Tournaments</a>
-                <a href="#teams">Teams</a>
+                <a href="home.html">Home</a>
+                <a href="Tournaments.html">Tournaments</a>
+                <a href="Teams.html">Teams</a>
                 <a href="players.html">Players</a>
-                <a class="active" href="news.html">News</a>
-                <a href="#gallery">Gallery</a>
-                <a href="#about">About</a>
+                <a class="active" href="news.html" aria-current="page">News</a>
+                <a href="Gallery.html">Gallery</a>
+                <a href="About.html">About</a>
             </nav>
-            <div class="nav-actions">
-                <a class="sign-in" href="#sign-in">Sign In</a>
-            </div>
+            <a class="sign-in" href="login.html"><span aria-hidden="true">♟</span> Sign In</a>
         </div>
     </header>
-    <main class="page-container">
-        <div class="page-header">
-            <h1>Latest Gaming News</h1>
-        </div>
-        <nav class="news-filters" aria-label="News categories">
-            <a class="filter-chip selected" href="#all">All</a>
-            <a class="filter-chip" href="#esports">Esports</a>
-            <a class="filter-chip" href="#updates">Updates</a>
-            <a class="filter-chip" href="#reviews">Reviews</a>
-        </nav>
-
-        <section class="news-grid" aria-label="Latest gaming news">
-            <div class="news-card">
-                <div class="news-art art-purple" aria-hidden="true"></div>
-                <div class="news-copy">
-                    <span class="news-category">Esports</span>
-                    <h2>Esports Is Growing Stronger in 2026</h2>
-                    <p>A new era for competitive gaming brings bigger prize pools and global audiences.</p>
-                    <span class="news-date"> &nbsp;Nov 28, 2026</span>
-                </div>
+    <main>
+        <section class="page-banner">
+            <div>
+                <h1>Latest Gaming News</h1>
+                <p>Stay updated with tournament results, roster moves and the biggest stories in esports.</p>
             </div>
+        </section>
 
-            <div class="news-card">
-                <div class="news-art art-pink" aria-hidden="true"></div>
-                <div class="news-copy">
-                    <span class="news-category">Updates</span>
-                    <h2>BGMI Grand Finals Schedule Announced</h2>
-                    <p>Sixteen squads qualify for the finals in December.</p>
-                    <span class="news-date"> &nbsp;Nov 25, 2026</span>
+        <section class="dashboard">
+            <div class="dashboard__inner">
+                <div class="section-heading">
+                    <h2><span></span>Latest News</h2>
+                    <p class="item-count" id="news-count">4 stories</p>
                 </div>
+
+                <nav class="news-filters" aria-label="News categories">
+                    <button class="filter-chip selected" type="button" data-category="all">All</button>
+                    <button class="filter-chip" type="button" data-category="esports">Esports</button>
+                    <button class="filter-chip" type="button" data-category="updates">Updates</button>
+                    <button class="filter-chip" type="button" data-category="reviews">Reviews</button>
+                </nav>
+
+                <section class="news-grid" aria-label="Latest gaming news">
+                    <article class="news-card" data-category="esports">
+                        <img src="assets/news-controller.png" alt="Esports tournament">
+                        <div class="news-copy"><span class="news-category">Esports</span><h2>Esports Is Growing Stronger in 2026</h2><p>A new era for competitive gaming brings bigger prize pools and global audiences.</p><span class="news-date">▣ Nov 28, 2026</span><a href="#">Read story</a></div>
+                    </article>
+                    <article class="news-card" data-category="updates">
+                        <img src="assets/BGMI battle cup india.jpg" alt="BGMI grand finals">
+                        <div class="news-copy"><span class="news-category">Updates</span><h2>BGMI Grand Finals Schedule Announced</h2><p>Sixteen squads qualify for the finals in December.</p><span class="news-date">▣ Nov 25, 2026</span><a href="#">Read story</a></div>
+                    </article>
+                    <article class="news-card" data-category="reviews">
+                        <img src="assets/image copy 8.png" alt="Gaming equipment">
+                        <div class="news-copy"><span class="news-category">Reviews</span><h2>Best Gaming Gear for Pro Players</h2><p>Mice, headsets and monitors the pros are using this season.</p><span class="news-date">▣ Nov 20, 2026</span><a href="#">Read story</a></div>
+                    </article>
+                    <article class="news-card" data-category="esports">
+                        <img src="assets/CS2 Global Cup.webp" alt="CS2 major">
+                        <div class="news-copy"><span class="news-category">Esports</span><h2>CS2 Major Roster Moves</h2><p>Teams finalize their lineups ahead of the Major.</p><span class="news-date">▣ Nov 18, 2026</span><a href="#">Read story</a></div>
+                    </article>
+                </section>
             </div>
-
-            <div class="news-card">
-                <div class="news-art art-blue" aria-hidden="true"></div>
-                <div class="news-copy">
-                    <span class="news-category">Reviews</span>
-                    <h2>Best Gaming Gear for Pro Players</h2>
-                    <p>Mice, headsets and monitors the pros are using this season.</p>
-                    <span class="news-date"> &nbsp;Nov 20, 2026</span>
-                </div>
-            </div>
-
-            <div class="news-card">
-                <div class="news-art art-orange" aria-hidden="true"></div>
-                <div class="news-copy">
-                    <span class="news-category">Esports</span>
-                    <h2>CS2 Major Roster Moves</h2>
-                    <p>Teams finalize their lineups ahead of the Major.</p>
-                    <span class="news-date"> &nbsp;Nov 18, 2026</span>
-                </div>
-            </article>
         </section>
     </main>
-    <footer class="footer">
-        &copy; 2026 GameArena · Built by a team of 5 · 
-    </footer>
+    <footer><p>&copy; 2026 GameArena. All rights reserved.</p></footer>
+    <script>
+        const filterButtons = [...document.querySelectorAll(".filter-chip")];
+        const newsCards = [...document.querySelectorAll(".news-card")];
+        const newsCount = document.getElementById("news-count");
+        filterButtons.forEach(button => button.addEventListener("click", () => {
+            filterButtons.forEach(item => item.classList.remove("selected"));
+            button.classList.add("selected");
+            const category = button.dataset.category;
+            let visible = 0;
+            newsCards.forEach(card => {
+                const matches = category === "all" || card.dataset.category === category;
+                card.hidden = !matches;
+                if (matches) visible++;
+            });
+            newsCount.textContent = `${visible} stor${visible === 1 ? "y" : "ies"}`;
+        }));
+    </script>
 </body>
 </html>
