@@ -22,7 +22,7 @@ h1{
     color:#fffff5;
     margin-bottom: 22px;
     font-size:36px;
-    font-weight:800;
+    font-weight:700;
     font-family:"Monoton",sans-serif;
 }
 .buttons{
@@ -33,7 +33,7 @@ h1{
 }
 .button{
     background:#ffffff;
-    border:3px solid;
+    border:0.5px solid;
     border-radius:800px;
     padding: 10px 24px;
     font-size:16px;
@@ -45,15 +45,17 @@ h1{
     background-color:#56436a00;
     border-color:#ffffff;
     color:#ffffff;
+    box-shadow:0px 12px 28px rgba(173, 171, 180, 0.3);
 }
 
 .grid{
-    columns:4;
-    column-gap:12px;
+    display:grid;
+    grid-template-columns:repeat(4,minmax(0,1fr));
+    gap:12px;
 }
 @media(max-width:1200px){
     .grid{
-        columns:3;
+        grid-template-columns:repeat(3,minmax(0,1fr));
     }
 }
 @media(max-width:600px){
@@ -61,7 +63,7 @@ h1{
         padding:32px 16px 48px;
     }
     .grid{
-        columns:2;
+        grid-template-columns:repeat(2,minmax(0,1fr));
     }
     h1{
         font-size:28px;
@@ -69,28 +71,16 @@ h1{
 }
 @media(max-width:380px){
     .grid{
-        columns:1;
+        grid-template-columns:1fr;
     }
     .button{
         padding:10px 18px;
     }
 }
-.card1{
-    background: linear-gradient(135deg,#6a28d9,#1f1255);
-    height:115px;
 
-}
-.card2{
-    background: linear-gradient(135deg,#6a28d9,#1f1255);
-    height:160px;
-}
-.card3{
-    background: linear-gradient(135deg,#6a28d9,#1f1255);
-    height:120px
-}
 .card{
-    break-inside:avoid;
-    margin-bottom:12px;
+    min-width:0;
+    aspect-ratio:16 / 10;
     border-radius:12px;
     box-shadow:10px;
     transition:transform 0.3s ease-in-out;
@@ -101,8 +91,67 @@ h1{
     font-weight: 700;
     font-size:17px;
     font-family:"caveat",sans-serif;
+    height:auto;
+    background-size:100% 100%;
+    background-position:center;
+    background-repeat:no-repeat;
 }
 .card:hover{
     transform:translateY(-9px);
     box-shadow:0px;
+}
+.img1{
+    background-image: url("https://4kwallpapers.com/images/walls/thumbs_3t/12516.jpg");
+}
+.img2{
+    background-image: url("https://sm.ign.com/t/ign_in/screenshot/default/image006-38su_vhs7.2560.jpg");
+}
+.img3{
+    background-image: url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQVnV1yF2JOcbSOSMmOD8a-Fz-yp8pFb7xopZ2yXk8JlyRxEuB1U8iU7lI&s");
+}
+.img4{
+    background-image: url("https://upload.wikimedia.org/wikipedia/en/3/31/Dota_2_Steam_artwork.jpg?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=original");
+                   
+}
+.img5{
+    background-image: url("https://plus.unsplash.com/premium_photo-1682097234698-eb9040b2072d?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D");
+}
+.img6{
+    background-image: url("https://i.pinimg.com/474x/93/06/2b/93062bc69b8152c2f70a9c64e2b61090.jpg");
+                   
+}
+.img7{
+    background-image: url("https://www.dexerto.com/cdn-image/wp-content/uploads/2023/03/03/counter-strike-2-csgo-sequel.jpg?width=1200&quality=60&format=auto");
+                   
+}
+.img8{
+    background-image: url("https://assetsio.gnwcdn.com/counter-strike_Dwt26M3.jpg?width=690&quality=85&format=jpg&dpr=1.5&auto=webp");
+
+}
+.img9{
+    background-image: url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRnV_I5B3oZR6Ug4FywaL1ibPJB6LCKbu_asQ0ldGCVCg&s");
+                   
+}
+.img10{
+    background-image: url("https://i.pinimg.com/474x/90/34/95/903495ba2d0a43d56e9efb43ed46d3ec.jpg");
+                   
+}
+
+.img11{
+    background-image: url("https://4kwallpapers.com/images/walls/thumbs_3t/12496.jpg");
+}
+.img12{
+    background-image: url("https://cdn1.epicgames.com/spt-assets/e6bcca5b37d0457ca881aec508205542/EGS_RocketLeague_PsyonixLLC_G1C_00-zbeqt.jpg?resize=1&w=1280&h=720&quality=medium");
+}
+.img13{
+    background-image: url("https://www.nintendo.com/eu/media/images/10_share_images/games_15/nintendo_switch_download_software_1/2x1_NSwitchDS_RocketLeague_S16_image1600w.jpg");
+}
+.img14{
+    background-image: url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTkRSzoVQ5JpTmQwe5Nh-BeazgHtIuliF_g6BY3M4BZSw&s");
+}
+.img15{
+    background-image: url("https://rockstarintel.com/wp-content/uploads/2025/09/896abb822fdc17d2e565b9eceefffd7a4d78e361-1-scaled.jpg");
+}
+.img16{
+    background-image: url("https://akm-img-a-in.tosshub.com/sites/itgaming/resources/202412/free-fire-max-mystery-shop171224041738.jpeg");
 }
