@@ -2,7 +2,7 @@
     background:linear-gradient(180deg,#121020 0%,#171525 100%);
     color:#ffffff;
     font-family:"Roboto",Arial,sans-serif;
-    padding:56px 0 70px;
+    padding:110px 0 70px;
     min-height:100vh;
     box-sizing:border-box;
 }
@@ -50,8 +50,7 @@ h1{
 }
 
 .gallery-navbar{
-    position:relative;
-    background:#171525;
+    background:transparent;
 }
 .gallery-menu{
     display:none;
@@ -153,7 +152,7 @@ h1{
 }
 @media(max-width:600px){
     .gallery-page{
-        padding:36px 0 48px;
+        padding:100px 0 48px;
     }
     .gallery-in{
         width:92%;
