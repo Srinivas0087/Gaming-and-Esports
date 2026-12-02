@@ -3,122 +3,143 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tournaments | GameArena</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800;900&family=Roboto:wght@400;500;600;700;800&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="Tournaments.css">
 </head>
 <body>
-    <header>
-        <h1>Tournaments</h1>
+    <header class="navbar">
+        <a class="logo" href="home.html">
+            <span>Games &amp; <span class="logo-accent">Esport</span></span>
+        </a>
+
+        <div class="nav-content">
+            <nav class="nav-links" aria-label="Main navigation">
+                <a href="home.html">Home</a>
+                <a class="active" href="Tournaments.html" aria-current="page">Tournaments</a>
+                <a href="Teams.html">Teams</a>
+                <a href="players.html">Players</a>
+                <a href="news.html">News</a>
+                <a href="Gallery.html">Gallery</a>
+                <a href="About.html">About</a>
+            </nav>
+            <a class="sign-in" href="login.html"><span aria-hidden="true">♟</span> Sign In</a>
+        </div>
     </header>
-        <section>
-            <button>All</button>
-            <button>Valorant Championship</button>
-            <button>BGMI Battle Cup</button>
-            <button>Free Fire Pro League</button>
-            <button>CS2 Global Cup</button>
+
+    <main>
+        <section class="tournament-banner">
+            <div>
+                <!-- <p class="banner-label"><span></span> Esports calendar</p> -->
+                <h1>Tournaments</h1>
+                <p>Follow the season, find your next match and register for upcoming competitions.</p>
+            </div>
         </section>
-        <section>
-            <button>All</button>
-            <button>Upcoming</button>
-            <button>Live</button>
-            <button>Completed</button>
-        </section>
-        <section>
-            <div class="cards">
-                <div class="card">
-                        <img src="https://res.cloudinary.com/strafe/image/upload/c_pad,b_auto,w_1200,h_630,f_jpg/abios/events/VALORANT-Champions--large.jpg" class="imgs"/>
-                    <div>
-                        <h2>Valorant Championship</h2>
-                        <p>📅5 Dec 2026</p>
-                        <p>🏆 $50,000</p>
-                        <p>Upcoming</p>
-                        <button>Register Now</button>
-                    </div>
+
+        <section class="dashboard">
+            <div class="dashboard__inner">
+                <div class="section-heading">
+                    <h2><span></span>All Tournaments</h2>
+                    <p class="tournament-count">8 events</p>
                 </div>
-                <div class="card">
-                    <div>
-                        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ03gUpn3LZ4MvbtAVrerm_7adF3mslkMWhU0nxYSGo2w&s" class="imgs"/>
-                    </div>
-                    <div>
-                        <h2>BGMI Battle Cup</h2>
-                        <p>📅8 Dec 2026</p>
-                        <p>🏆 $1,00,000</p>
-                        <p>Upcoming</p>
-                        <button>Register Now</button>
-                    </div>
+
+                <div class="filter-bar" aria-label="Filter tournaments">
+                    <button class="filter-button active" type="button" data-game="all">All</button>
+                    <button class="filter-button" type="button" data-game="valorant">Valorant</button>
+                    <button class="filter-button" type="button" data-game="bgmi">BGMI</button>
+                    <button class="filter-button" type="button" data-game="free-fire">Free Fire</button>
+                    <button class="filter-button" type="button" data-game="cs2">CS2</button>
                 </div>
-                <div class="card">
-                    <div>
-                        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSWpc_ME5WYNAqWn_6Z9WqzEZFosNsGKcvQFZSDRwLcSQ&s=10" class="imgs"/>
-                    </div>
-                    <div>
-                        <h2>Free Fire Pro League</h2>
-                        <p>📅10 Dec 2026</p>
-                        <p>🏆 $75,000</p>
-                        <p>Upcoming</p>
-                        <button>Register Now</button>
-                    </div>
-                </div>
-                <div class="card">
-                    <div>
-                        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSmyo36Uqh_fCnukh9-EMU8uk5HuK-ss5NYJ4C4Gt7wTQ&s=10" class="imgs"/>
-                    </div>
-                    <div>
-                        <h2>CS2 Global Cup</h2>
-                        <p>📅30 Nov-2Dec 2026</p>
-                        <p>🏆 $80,000</p>
-                        <p>Live</p>
-                        <button>Register Now</button>
-                    </div>
-                </div>
-                <div class="card">
-                    <div>
-                        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRIezAcyKSHk884CF7ETagpiuYEXdEhgxUS4nlsLrntsEq3l2c79OTIhkM7&s=10" class="imgs"/>
-                    </div>
-                    <div>
-                        <h2>Dota 2 Masters</h2>
-                        <p>📅 30 Nov-3Dec 2026</p>
-                        <p>🏆 $90,000</p>
-                        <p>Live</p>
-                        <button>Register Now</button>
-                    </div>
-                </div>
-                <div class="card">
-                    <div>
-                        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRyp3OHa-DMnvcv0UIHKNOs91Jrf9wdsjVsIFakdH9Vetbdk7BOTdZWF3--&s=10" class="imgs"/>
-                    </div>
-                    <div>
-                        <h2>League of Legends Cup</h2>
-                        <p>📅 29 Nov-1 Dec 2026</p>
-                        <p>🏆 $1,50,000</p>
-                        <p>Live</p>
-                        <button>Register Now</button>
-                    </div>
-                </div>
-                <div class="card">
-                    <div>
-                        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRzkaeXamfCvjX1LYnIvbjwXLVRGoJOLRchKgp2YebLOl6iQfq2Q5qfJcY&s=10" class="imgs"/>
-                    </div>
-                    <div>
-                        <h2>PUBG Global Challenge</h2>
-                        <p>📅 25-27 Nov 2026</p>
-                        <p>🏆 $1,20,000</p>
-                        <p>Live</p>
-                        <button>Register Now</button>
-                    </div>
-                </div>
-                <div class="card">
-                    <div>
-                        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQhVeg-uEdV4H0UHoWaHmH-bFJDNv5DdFc3odaJ-eXr9Q&s=10" class="imgs"/>
-                    </div>
-                    <div>
-                        <h2>Rocket League Championship</h2>
-                        <p>📅 20-22 Nov 2026</p>
-                        <p>🏆 $60,000</p>
-                        <p>Completed</p>
-                        <button>Register Now</button>
-                    </div>
+
+                <div class="tournament-grid">
+                    <article class="tournament-card" data-game="valorant" data-status="Upcoming">
+                        <img class="tournament-card__image" src="valorant tournament.jpg" alt="Valorant Championship">
+                        <div class="tournament-card__body">
+                            <h3>Valorant Championship</h3>
+                            <p class="date"><span>▣</span> Dec 10 – 14, 2026</p>
+                            <p class="prize"><span>♜</span> $250,000 · Upcoming</p>
+                            <a href="#">Tournament details</a>
+                        </div>
+                    </article>
+
+                    <article class="tournament-card" data-game="bgmi" data-status="Upcoming">
+                        <img class="tournament-card__image" src="BGMI battle cup india.jpg" alt="BGMI Battle Cup">
+                        <div class="tournament-card__body">
+                            <h3>BGMI Battle Cup India</h3>
+                            <p class="date"><span>▣</span> Dec 18 – 21, 2026</p>
+                            <p class="prize"><span>♜</span> ₹1,00,000 · Upcoming</p>
+                            <a href="#">Tournament details</a>
+                        </div>
+                    </article>
+
+                    <article class="tournament-card" data-game="free-fire" data-status="Upcoming">
+                        <img class="tournament-card__image" src="Free fire max.webp" alt="Free Fire Pro League">
+                        <div class="tournament-card__body">
+                            <h3>Free Fire Max</h3>
+                            <p class="date"><span>▣</span> Dec 10, 2026</p>
+                            <p class="prize"><span>♜</span> $75,000 · Upcoming</p>
+                            <a href="#">Tournament details</a>
+                        </div>
+                    </article>
+
+                    <article class="tournament-card" data-game="cs2" data-status="Live">
+                        <img class="tournament-card__image" src="CS2 Global Cup.webp" alt="CS2 Global Cup">
+                        <div class="tournament-card__body">
+                            <h3>CS2 Global Cup</h3>
+                            <p class="date"><span>▣</span> Nov 30 – Dec 02, 2026</p>
+                            <p class="prize"><span>♜</span> $300,000 · Live</p>
+                            <a href="#">Tournament details</a>
+                        </div>
+                    </article>
+
+                    <article class="tournament-card" data-game="dota" data-status="Live">
+                        <img class="tournament-card__image" src="Dota 2 Masters.jpg" alt="Dota 2 Masters">
+                        <div class="tournament-card__body">
+                            <h3>Dota 2 Masters</h3>
+                            <p class="date"><span>▣</span> Nov 30 – Dec 03, 2026</p>
+                            <p class="prize"><span>♜</span> $500,000 · Live</p>
+                            <a href="#">Tournament details</a>
+                        </div>
+                    </article>
+
+                    <article class="tournament-card" data-game="league" data-status="Live">
+                        <img class="tournament-card__image" src="assets/image copy 10.png" alt="League of Legends Cup">
+                        <div class="tournament-card__body">
+                            <h3>League of Legends Cup</h3>
+                            <p class="date"><span>▣</span> Nov 29 – Dec 01, 2026</p>
+                            <p class="prize"><span>♜</span> $150,000 · Live</p>
+                            <a href="#">Tournament details</a>
+                        </div>
+                    </article>
+
+                    <article class="tournament-card" data-game="pubg" data-status="Live">
+                        <img class="tournament-card__image" src="assets/image copy 11.png" alt="PUBG Global Challenge">
+                        <div class="tournament-card__body">
+                            <h3>PUBG Global Challenge</h3>
+                            <p class="date"><span>▣</span> Nov 25 – 27, 2026</p>
+                            <p class="prize"><span>♜</span> $120,000 · Live</p>
+                            <a href="#">Tournament details</a>
+                        </div>
+                    </article>
+
+                    <article class="tournament-card" data-game="rocket-league" data-status="Completed">
+                        <img class="tournament-card__image" src="assets/image copy 4.png" alt="Rocket League Championship">
+                        <div class="tournament-card__body">
+                            <h3>Rocket League Championship</h3>
+                            <p class="date"><span>▣</span> Nov 20 – 22, 2026</p>
+                            <p class="prize"><span>♜</span> $60,000 · Completed</p>
+                            <a href="#">Tournament details</a>
+                        </div>
+                    </article>
                 </div>
             </div>
         </section>
+    </main>
+
+    <footer>
+        <p>© 2026 GameArena. All rights reserved.</p>
+    </footer>
 </body>
 </html>
