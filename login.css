@@ -3,6 +3,9 @@
 }
 
 body {
+    display: flex;
+    min-height: 100vh;
+    flex-direction: column;
     margin: 0;
     color: #24233a;
     background: #bab8e1;
@@ -20,7 +23,8 @@ a {
 
 .signup-page {
     display: grid;
-    min-height: 100vh;
+    min-height: 0;
+    flex: 1;
     padding: 40px 24px;
     place-items: center;
     background: #bab8e1;
@@ -411,7 +415,7 @@ a:focus-visible {
     }
 
     .signup-card {
-        min-height: 100vh;
+        min-height: 0;
         border-radius: 0;
     }
 
