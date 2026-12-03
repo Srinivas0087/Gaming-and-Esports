@@ -74,6 +74,9 @@ body {
     font-weight: 700;
     text-decoration: none;
 }
+.nav-links a:hover {
+    color:var(--highlight);
+}
 
 .nav-links a.active {
     color: #ffffff;

@@ -83,6 +83,9 @@ body {
 .nav-links a.active {
     color: #ffffff;
 }
+.nav-links a:hover {
+    color:var(--highlight);
+}
 
 .sign-in {
     display: inline-flex;
@@ -363,4 +366,8 @@ footer {
     .filter-button {
         white-space: nowrap;
     }
+}
+
+.nav-links a.active {
+    color: #ffffff;
 }

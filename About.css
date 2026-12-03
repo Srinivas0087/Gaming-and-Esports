@@ -295,6 +295,9 @@ a {
     font-size: 13px;
     font-weight: 700;
 }
+.nav-links a.active {
+    color: #ffffff;
+}
 
 .contact-card input,
 .contact-card textarea {

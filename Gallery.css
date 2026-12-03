@@ -28,6 +28,7 @@ h1{
     margin-bottom:20px;
     flex-wrap:wrap;
 }
+
 .button{
     background:var(--surface);
     border:1px solid var(--border);
@@ -246,4 +247,8 @@ h1{
 }
 .img16{
     background-image: url("assets/img16.webp");
+}
+
+.nav-links a.active {
+    color: #ffffff;
 }

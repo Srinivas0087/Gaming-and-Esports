@@ -55,6 +55,9 @@ body {
     font-weight: 700;
     text-decoration: none;
 }
+.nav-links a:hover {
+    color:var(--highlight);
+}
 .nav-links a.active { color: #fff; }
 .sign-in {
     display: inline-flex;
@@ -293,4 +296,8 @@ footer {
     .player-cont, .news-grid { grid-template-columns:1fr; }
     .news-filters { flex-wrap:nowrap; overflow-x:auto; padding-bottom:4px; }
     .filter-chip { white-space:nowrap; }
+}
+
+.nav-links a.active {
+    color: #ffffff;
 }
